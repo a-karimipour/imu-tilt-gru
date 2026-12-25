@@ -1,0 +1,9 @@
+trial,acc,gyro,cf,vqf,gru,filter+gru,vqf+gru
+02_undisturbed_slow_rotation_B,3.81,21.79,1.30,0.40,1.63,1.35,0.41
+08_undisturbed_fast_rotation_with_breaks_A,20.47,32.99,2.65,1.80,8.94,2.54,1.76
+11_undisturbed_slow_translation_B,8.91,28.46,1.86,0.41,2.51,1.79,0.42
+17_undisturbed_fast_translation_with_breaks_A,68.94,13.87,3.61,0.51,9.43,3.74,0.72
+22_undisturbed_fast_combined_240s,28.89,1.61,2.45,1.06,3.94,1.91,0.74
+24_disturbed_tapping_A,11.44,51.51,2.25,0.51,3.04,2.38,0.51
+30_disturbed_stationary_magnet_C,52.10,8.47,7.59,1.51,8.55,6.96,1.14
+37_disturbed_office_A,13.54,13.10,1.60,0.72,2.52,1.38,0.55
